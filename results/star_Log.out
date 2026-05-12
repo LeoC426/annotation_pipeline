@@ -1,0 +1,105 @@
+STAR version=2.7.10b
+STAR compilation time,server,dir=2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+STAR git: On branch master ; commit c6f8efc2c7043ef83bf8b0d9bed36bbb6b9b1133 ; diff files: CHANGES.md 
+##### Command Line:
+STAR --genomeDir data/star_index --readFilesIn data/reads.fastq --runThreadN 4 --limitBAMsortRAM 4000000000 --outSAMtype BAM Unsorted --outFileNamePrefix results/star_
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 results/star_
+###### All USER parameters from Command Line:
+genomeDir                     data/star_index     ~RE-DEFINED
+readFilesIn                   data/reads.fastq        ~RE-DEFINED
+runThreadN                    4     ~RE-DEFINED
+limitBAMsortRAM               4000000000     ~RE-DEFINED
+outSAMtype                    BAM   Unsorted        ~RE-DEFINED
+outFileNamePrefix             results/star_     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runThreadN                        4
+genomeDir                         data/star_index
+readFilesIn                       data/reads.fastq   
+limitBAMsortRAM                   4000000000
+outFileNamePrefix                 results/star_
+outSAMtype                        BAM   Unsorted   
+
+-------------------------------
+##### Final effective command line:
+STAR   --runThreadN 4   --genomeDir data/star_index   --readFilesIn data/reads.fastq      --limitBAMsortRAM 4000000000   --outFileNamePrefix results/star_   --outSAMtype BAM   Unsorted   
+----------------------------------------
+
+Number of fastq files for each mate = 1
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+Finished loading and checking parameters
+Reading genome generation parameters:
+### STAR   --runMode genomeGenerate      --genomeDir data/star_index   --genomeFastaFiles data/genome.fa      --genomeSAindexNbases 10
+### GstrandBit=32
+versionGenome                 2.7.4a     ~RE-DEFINED
+genomeType                    Full     ~RE-DEFINED
+genomeFastaFiles              data/genome.fa        ~RE-DEFINED
+genomeSAindexNbases           10     ~RE-DEFINED
+genomeChrBinNbits             18     ~RE-DEFINED
+genomeSAsparseD               1     ~RE-DEFINED
+genomeTransformType           None     ~RE-DEFINED
+genomeTransformVCF            -     ~RE-DEFINED
+sjdbOverhang                  0     ~RE-DEFINED
+sjdbFileChrStartEnd           -        ~RE-DEFINED
+sjdbGTFfile                   -     ~RE-DEFINED
+sjdbGTFchrPrefix              -     ~RE-DEFINED
+sjdbGTFfeatureExon            exon     ~RE-DEFINED
+sjdbGTFtagExonParentTranscripttranscript_id     ~RE-DEFINED
+sjdbGTFtagExonParentGene      gene_id     ~RE-DEFINED
+sjdbInsertSave                Basic     ~RE-DEFINED
+genomeFileSizes               14680064   100296120        ~RE-DEFINED
+Genome version is compatible with current STAR
+Number of real (reference) chromosomes= 17
+1	I	230218	0
+2	II	813184	262144
+3	III	316620	1310720
+4	IV	1531933	1835008
+5	V	576874	3407872
+6	VI	270161	4194304
+7	VII	1090940	4718592
+8	VIII	562643	6029312
+9	IX	439888	6815744
+10	X	745751	7340032
+11	XI	666816	8126464
+12	XII	1078177	8912896
+13	XIII	924431	10223616
+14	XIV	784333	11272192
+15	XV	1091291	12058624
+16	XVI	948066	13369344
+17	Mito	85779	14417920
+Started loading the genome: Fri May  8 13:05:23 2026
+
+Genome: size given as a parameter = 14680064
+SA: size given as a parameter = 100296120
+SAindex: size given as a parameter = 1
+Read from SAindex: pGe.gSAindexNbases=10  nSAi=1398100
+nGenome=14680064;  nSAbyte=100296120
+GstrandBit=32   SA number of indices=24314210
+Shared memory is not used for genomes. Allocated a private copy of the genome.
+Genome file size: 14680064 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading Genome ... done! state: good=1 eof=0 fail=0 bad=0; loaded 14680064 bytes
+SA file size: 100296120 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading SA ... done! state: good=1 eof=0 fail=0 bad=0; loaded 100296120 bytes
+Loading SAindex ... done: 6116787 bytes
+Finished loading the genome: Fri May  8 13:05:27 2026
+
+alignIntronMax=alignMatesGapMax=0, the max intron size will be approximately determined by (2^winBinNbits)*winAnchorDistNbins=589824
+Created thread # 1
+Created thread # 2
+Created thread # 3
+Thread #3 end of input stream, nextChar=-1
+Completed: thread #3
+Completed: thread #2
+Completed: thread #1
+Completed: thread #0
+Joined thread # 1
+Joined thread # 2
+Joined thread # 3
+May 08 13:24:06 ..... finished mapping
+RAM after mapping:
+VmPeak:	  948776 kB; VmSize:	  948744 kB; VmHWM:	  720792 kB; VmRSS:	  720792 kB; 
+RAM after freeing genome index memory:
+VmPeak:	  948776 kB; VmSize:	  830480 kB; VmHWM:	  720792 kB; VmRSS:	  602596 kB; 
+ALL DONE!

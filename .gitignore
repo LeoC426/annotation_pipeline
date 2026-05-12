@@ -1,0 +1,40 @@
+# Snakemake and Dockerfile
+.snakemake/
+dockerfile
+
+# Python cache
+__pycache__/
+*.pyc
+
+# FASTQ / BAM / genomics
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.fa
+*.fasta
+*.fna
+*.fa.gz
+*.fasta.gz
+
+# STAR generated files
+.snakemake_timestamp
+Log.out
+SA
+SAindex
+Genome
+genomeParameters.txt
+chrLength.txt
+chrName.txt
+chrNameLength.txt
+chrStart.txt
+exonGeTrInfo.tab
+exonInfo.tab
+geneInfo.tab
+sjdbInfo.txt
+sjdbList.fromGTF.out.tab
+sjdbList.out.tab
+transcriptInfo.tab

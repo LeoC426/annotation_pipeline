@@ -1,0 +1,7 @@
+	STAR --genomeDir data/star_index --readFilesIn data/reads.fastq --runThreadN 4 --limitBAMsortRAM 4000000000 --outSAMtype BAM Unsorted --outFileNamePrefix results/star_
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 08 13:05:23 ..... started STAR run
+May 08 13:05:23 ..... loading genome
+May 08 13:05:27 ..... started mapping
+May 08 13:24:06 ..... finished mapping
+May 08 13:24:06 ..... finished successfully
